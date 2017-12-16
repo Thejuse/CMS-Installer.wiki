@@ -1,0 +1,1 @@
+&copy; Julian Seidl - 2017
